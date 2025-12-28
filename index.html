@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2048 Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>2048</h1>
+            <div class="score-container">
+                <div class="score-box">
+                    <span class="score-label">Score</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="score-box">
+                    <span class="score-label">Best</span>
+                    <span id="best-score">0</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="controls">
+            <button id="new-game-btn">New Game</button>
+        </div>
+
+        <div class="powers-section">
+            <h3 class="powers-header">Powers</h3>
+            <div class="powers">
+                <button id="undo-btn" disabled>Undo</button>
+                <button id="swap-btn">Swap</button>
+                <button id="delete-btn">Delete</button>
+                <button id="double-btn">Double</button>
+            </div>
+        </div>
+
+        <div class="mode-indicator" id="mode-indicator"></div>
+
+        <div class="game-container" id="game-container">
+            <div class="tile-container" id="tile-container"></div>
+            <div class="game-message" id="game-message">
+                <p></p>
+                <button id="retry-btn">Try Again</button>
+            </div>
+        </div>
+
+        <div class="instructions">
+            <p><strong>How to play:</strong> Use arrow keys to move tiles. Tiles with the same number merge!</p>
+            <p><strong>Special powers:</strong></p>
+            <ul>
+                <li><strong>Undo:</strong> Go back to previous state (unlimited!)</li>
+                <li><strong>Swap:</strong> Click two tiles to swap their positions</li>
+                <li><strong>Delete:</strong> Click a tile to remove all tiles with that number</li>
+                <li><strong>Double:</strong> Click a tile to double its value</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
